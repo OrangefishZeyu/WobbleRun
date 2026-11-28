@@ -1,0 +1,29 @@
+# Unity caches, local settings, and exported players
+/[Ll]ibrary/
+/[Tt]emp/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Generated IDE files
+/[Bb]in/
+/[Oo]bj/
+/.vs/
+/.idea/
+/*.sln
+/*.slnx
+/*.csproj
+*.user
+*.userprefs
+
+# Local secrets and OS files
+.env
+.env.*
+!.env.example
+*.pfx
+*.keystore
+.DS_Store
+Thumbs.db
